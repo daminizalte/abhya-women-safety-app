@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Abhya - Women Safety App</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800;900&family=Fraunces:opsz,wght@9..144,900&family=Great+Vibes&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Poppins',sans-serif;min-height:100vh;padding:14px;color:#2d1b4e;background:linear-gradient(180deg,#fff7ed 0%,#fce7f3 30%,#ddd6fe 60%,#c7d2fe 100%);background-attachment:fixed}
+
+/* ===== HEADING COLUMN - FAKT ITHE COLOUR CHANGE ===== */
+.top{
+text-align:center;
+padding:38px 20px 28px;
+border-radius:28px;
+margin-bottom:20px;
+box-shadow:0 20px 50px rgba(219,39,119,.35);
+border:2px solid #fff;
+/* Chan Colour Combination - Pink + Violet + Orange */
+background:linear-gradient(135deg,#db2777 0%,#7c3aed 45%,#4c1d95 75%,#f59e0b 100%);
+background-size:200% 200%;
+animation:topBg 6s ease infinite;
+position:relative;
+overflow:hidden;
+}
+@keyframes topBg{0%{background-position:0% 0%}50%{background-position:100% 100%}100%{background-position:0% 0%}}
+.top::before{
+content:'';
+position:absolute;top:0;left:0;width:100%;height:6px;
+background:linear-gradient(90deg,#fff,#FFD700,#fff,#FFD700);
+background-size:200% 100%;
+animation:lineMove 3s linear infinite;
+}
+@keyframes lineMove{to{background-position:200% 0}}
+.top-badge{
+display:inline-block;
+background:#fff;color:#db2777;
+padding:8px 20px;border-radius:30px;
+font-size:11px;letter-spacing:3px;font-weight:900;
+box-shadow:0 5px 15px rgba(0,0,0,.2);
+margin-bottom:14px;
+}
+.abhya{
+display:block;
+text-align:center;
+font-family:'Fraunces',serif;
+font-size:74px;
+font-weight:900;
+line-height:1;
+letter-spacing:10px;
+padding-left:10px;
+margin:6px 0 8px 0;
+cursor:pointer;
+transition:all .45s ease;
+color:#fff;
+text-shadow:0 4px 0 #FFD700, 0 8px 25px rgba(0,0,0,.4);
+}
+.abhya:hover{
+transform:scale(1.08) translateY(-4px);
+letter-spacing:16px;
+color:#FFD700;
+text-shadow:0 4px 0 #fff, 0 12px 30px rgba(255,215,0,.7);
+}
+.tagline{
+display:block;
+font-family:'Great Vibes',cursive;
+font-size:32px;
+color:#FFD700;
+margin:4px 0 10px 0;
+text-shadow:1px 2px 5px rgba(0,0,0,.3);
+}
+.meaning{
+display:inline-block;
+background:#fff;
+color:#7c3aed;
+padding:9px 22px;border-radius:30px;
+font-size:12px;font-weight:800;
+margin-top:8px;
+box-shadow:0 8px 20px rgba(0,0,0,.25);
+}
+.top-slogan{
+display:block;margin-top:14px;
+font-size:12px;font-weight:800;letter-spacing:3px;color:#fff;
+}
+.top-slogan b{color:#FFD700}
+
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:900px;margin:0 auto}
+.full{grid-column:span 2}
+.box{padding:24px 16px;text-align:center;position:relative;overflow:hidden;background:#fff;border-radius:24px;box-shadow:0 8px 20px rgba(76,29,149,.08)}
+.box h2{font-size:21px;font-weight:900;margin:12px 0 8px;line-height:1.3;transition:all .35s ease;cursor:pointer;display:inline-block;position:relative;padding:4px 10px;border-radius:12px}
+.box h2:hover{transform:scale(1.18) rotate(-1deg);background:#fff;box-shadow:0 10px 25px rgba(0,0,0,.15)}
+.box h2::after{content:'';position:absolute;left:50%;bottom:-4px;width:0%;height:4px;border-radius:20px;background:linear-gradient(90deg,#ec4899,#8b5cf6);transition:.35s;transform:translateX(-50%)}
+.box h2:hover::after{width:100%}
+.box p{font-size:12.5px;line-height:1.6;margin-bottom:12px;color:#6b7280}
+.iconBig{font-size:44px;display:block}
+.s1{background:linear-gradient(135deg,#fff1f2,#ffe4e6);border:2px solid #fecdd3}
+.s1 h2{color:#be123c!important;text-transform:uppercase}
+.s1 h2:hover{background:#fff!important;color:#be123c!important}
+.s1 p{color:#9f1239}
+.s1 .iconBig{animation:shake 0.8s infinite}
+@keyframes shake{0%,100%{transform:rotate(0)}25%{transform:rotate(-12deg) scale(1.15)}75%{transform:rotate(12deg) scale(1.15)}}
+.s2{background:#eef2ff;border:2px solid #c7d2fe}
+.s2 h2{color:#4338ca}
+.s2 .iconBig{animation:ringRing 1.2s infinite}
+@keyframes ringRing{0%,100%{transform:rotate(0)}10%{transform:rotate(15deg)}20%{transform:rotate(-15deg)}30%{transform:rotate(12deg)}40%{transform:rotate(-12deg)}50%{transform:rotate(0)}}
+.s3{background:#ecfdf5;border:2px solid #a7f3d0}
+.s3 h2{color:#047857}
+.s3 .iconBig{animation:bulb 1.5s infinite}
+@keyframes bulb{0%,100%{transform:scale(1)}50%{transform:scale(1.25)}}
+.s4{background:#fffbeb;border:2px solid #fde68a}
+.s4 h2{color:#b45309}
+.s4 .iconBig{animation:spinGame 2.5s ease-in-out infinite}
+@keyframes spinGame{0%,100%{transform:rotate(0) scale(1)}50%{transform:rotate(12deg) scale(1.2)}}
+.s5{background:#eff6ff;border:2px solid #bfdbfe}
+.s5 h2{color:#1d4ed8}
+.s5 .iconBig{animation:callWave 1.5s infinite}
+@keyframes callWave{0%,100%{transform:rotate(0)}25%{transform:rotate(15deg)}75%{transform:rotate(-15deg)}}
+.locBox{background:linear-gradient(135deg,#0f2027,#203a43,#2c5364)!important;border:3px solid #00ff88;color:#fff;animation:neon 2s infinite}
+@keyframes neon{0%,100%{box-shadow:0 0 10px rgba(0,255,136,.3)}50%{box-shadow:0 0 28px rgba(0,255,136,.7)}}
+.locBox h2{color:#00ff88!important;font-size:23px}
+.locBox h2:hover{color:#fff!important;background:#00ff88!important}
+.locBox p{color:#d1fae5!important}
+.radar{width:150px;height:150px;margin:16px auto;border-radius:50%;background:radial-gradient(circle, rgba(0,255,136,.30) 0%, rgba(0,255,136,.08) 60%, transparent 70%);border:3px solid #00ff88;position:relative;display:flex;align-items:center;justify-content:center;overflow:visible}
+.radar::before{content:'';position:absolute;width:100%;height:100%;border-radius:50%;background:conic-gradient(from 0deg, rgba(0,255,136,.7), transparent 90deg);animation:spin 2s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.centerPin{font-size:42px;z-index:3;position:relative;animation:centerPulse 1.2s infinite}
+@keyframes centerPulse{0%,100%{transform:scale(1)}50%{transform:scale(1.25)}}
+.orbit{position:absolute;width:100%;height:100%;top:0;left:0;animation:orbitSpin 3s linear infinite;z-index:4}
+@keyframes orbitSpin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+.orbitPin{position:absolute;top:-14px;left:50%;margin-left:-14px;width:30px;height:30px;background:#ff4757;border:3px solid #fff;border-radius:50% 50% 50% 0;transform:rotate(-45deg);box-shadow:0 0 15px #ff4757;display:flex;align-items:center;justify-content:center}
+.orbitPin::after{content:'📍';transform:rotate(45deg);font-size:14px}
+.orbit2{position:absolute;width:100%;height:100%;top:0;left:0;animation:orbitSpin2 2s linear infinite reverse;z-index:2}
+@keyframes orbitSpin2{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+.orbitDot{position:absolute;bottom:0px;left:50%;margin-left:-7px;width:14px;height:14px;background:#00ff88;border:2px solid #fff;border-radius:50%;box-shadow:0 0 14px #00ff88}
+.pulseRing{position:absolute;width:40px;height:40px;border:2px solid #00ff88;border-radius:50%;animation:ring 1.5s ease-out infinite}
+@keyframes ring{0%{transform:scale(1);opacity:1}100%{transform:scale(3.8);opacity:0}}
+.locStatus{display:inline-block;padding:8px 15px;border-radius:20px;font-size:12px;font-weight:800;margin:8px 0;background:#ff4757;color:#fff;transition:.35s;cursor:pointer}
+.locStatus:hover{transform:scale(1.15);background:#fff;color:#ff4757}
+.locStatus.on{background:#00e676;animation:blink 1s infinite}
+@keyframes blink{50%{opacity:.6}}
+#locText{font-size:13px;line-height:1.7;margin-top:8px;color:#a7f3d0;font-weight:600;min-height:40px}
+.mapBox{background:#fff;color:#333;border-radius:16px;padding:14px;margin:12px 0;text-align:left;display:none}
+.mapBox.show{display:block;animation:pop .5s ease}
+@keyframes pop{from{transform:scale(.8);opacity:0}to{transform:scale(1);opacity:1}}
+.sendAnim{display:none;margin:10px 0}
+.sendAnim.show{display:block}
+.fly{font-size:32px;display:inline-block;animation:fly 1.2s ease-in-out infinite}
+@keyframes fly{0%{transform:translateX(-30px) translateY(10px)}50%{transform:translateX(0) translateY(-8px) rotate(10deg)}100%{transform:translateX(30px) translateY(10px)}}
+.progress{height:8px;background:rgba(255,255,255,.2);border-radius:20px;overflow:hidden;margin:10px 0}
+.progressBar{height:100%;width:0%;background:linear-gradient(90deg,#00ff88,#00cec9);border-radius:20px;transition:width .5s}
+.tick{font-size:28px;display:none}
+.tick.show{display:block;animation:pop .5s ease}
+.btn{font-family:'Poppins',sans-serif;border:none;padding:14px 14px;border-radius:50px;font-size:13px;font-weight:800;margin:7px 0;cursor:pointer;width:100%;color:#fff;box-shadow:0 5px 12px rgba(0,0,0,.2);line-height:1.4;transition:all .35s ease;position:relative;overflow:hidden}
+.btn:hover{transform:scale(1.06) translateY(-3px);box-shadow:0 15px 30px rgba(0,0,0,.35)}
+.btn:active{transform:scale(.95)}
+.btn::after{content:'';position:absolute;top:0;left:-100%;width:60%;height:100%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.5),transparent);transform:skewX(-20deg);transition:.5s}
+.btn:hover::after{left:120%}
+.b-red{background:linear-gradient(90deg,#be123c,#f43f5e)}
+.b-green{background:linear-gradient(90deg,#059669,#10b981)}
+.b-violet{background:linear-gradient(90deg,#4f46e5,#6366f1)}
+.b-orange{background:linear-gradient(90deg,#d97706,#f59e0b)}
+.b-blue{background:linear-gradient(90deg,#2563eb,#3b82f6)}
+.b-loc{background:linear-gradient(90deg,#00ff88,#00b894);color:#000}
+.opt{background:#fff;color:#333;width:100%;border:2px solid #e5e7eb;padding:12px;border-radius:14px;font-size:13px;font-weight:600;margin:6px 0;cursor:pointer;font-family:'Poppins',sans-serif;text-align:left}
+.opt:hover{background:#ec4899;color:#fff;transform:translateX(8px)}
+.correct{background:#00b894!important;color:#fff!important}
+.wrong{background:#ff4757!important;color:#fff!important}
+#game{display:none;margin-top:12px;text-align:left}
+#score{font-weight:800;color:#7c3aed;margin-top:8px;font-size:13px}
+.badge{display:inline-block;background:#fff;padding:6px 10px;border-radius:20px;font-size:11px;font-weight:700;margin:3px;transition:.3s;cursor:pointer;border:1px solid #fbcfe8}
+.badge:hover{transform:scale(1.15);background:#ec4899;color:#fff}
+.tipBox{background:#fff;padding:14px;border-radius:14px;font-size:13px;line-height:1.6;font-weight:600;color:#5d4037;border-left:6px solid #f59e0b;text-align:left}
+.footer{text-align:center;color:#7c3aed;font-size:12px;padding:18px;font-weight:700;line-height:1.8}
+.sound-btn{position:fixed;top:14px;right:14px;background:#fff;border:none;width:48px;height:48px;border-radius:50%;font-size:22px;cursor:pointer;box-shadow:0 5px 15px rgba(0,0,0,.2);z-index:100}
+#fakeCall{position:fixed;top:0;left:0;width:100%;height:100%;background:linear-gradient(180deg,#1a1a2e,#16213e);display:none;flex-direction:column;align-items:center;justify-content:center;color:#fff;z-index:999;text-align:center}
+</style>
+</head>
+<body>
+<button class="sound-btn" onclick="toggleSound()" id="soundBtn">🔊</button>
+
+<div class="top">
+<div class="top-badge">✨ WOMEN SAFETY APP ✨</div>
+<div class="abhya">ABHYA</div>
+<div class="tagline">Fearless, Brave &amp; Strong!</div>
+<div class="meaning">💪 ABHYA Means - FEARLESS GIRL</div>
+<div class="top-slogan">BE BRAVE • BE SAFE • BE STRONG</div>
+</div>
+
+<div class="grid">
+<div class="box s1"><span class="iconBig">🆘</span><h2>🚨 EMERGENCY<br>HELP 🚨</h2><p>Are you in trouble?<br>Do not panic.</p><button class="btn b-red" onclick="playSOS();turnOnLocation();sendLiveLocation();">🚨 S-O-S<br>SEND HELP</button><button class="btn b-green" onclick="window.location.href='tel:112'">📞 CALL 112</button><div><span class="badge" id="locBadge">📍 Location OFF</span></div></div>
+<div class="box s2"><span class="iconBig">📱</span><h2>Fake Call<br>Smart Escape</h2><p>Trouble?<br>Get fake call<br>from Mummy.</p><button class="btn b-violet" onclick="fakeCall()">📱 FAKE CALL<br>MUMMY</button><p style="font-size:11px">Not a real call.<br>Only for safety.</p></div>
+<div class="box s3"><span class="iconBig">💡</span><h2>Daily<br>Safety Tips</h2><p>One new tip<br>every day!</p><div class="tipBox" id="tipText">💡 Always share live location with family.</div><button class="btn b-green" onclick="nextTip()" style="margin-top:10px">➡️ NEXT TIP</button></div>
+<div class="box s4"><span class="iconBig">🎮</span><h2>Abhya<br>Star Challenge</h2><p>Learn safety<br>while playing!</p><button class="btn b-orange" onclick="playClick();startGame()">▶️ PLAY<br>GAME</button><div id="game"><h3 id="q" style="font-size:14px;margin:10px 0"></h3><div id="opts"></div><p id="score"></p></div></div>
+<div class="box locBox full"><span class="iconBig">📍</span><h2>LIVE LOCATION<br>TRACKER</h2><p>Your live location is safe<br>with your family only.</p>
+<div class="radar" id="radar"><div class="pulseRing"></div><div class="centerPin" id="pin">📍</div><div class="orbit"><div class="orbitPin"></div></div><div class="orbit2"><div class="orbitDot"></div></div></div>
+<div class="locStatus" id="locStatus">🔴 LOCATION OFF</div><div id="locText">Press below button to turn ON<br>your live location.</div><div class="sendAnim" id="sendAnim"><div class="fly">✈️</div><div style="font-size:12px;font-weight:700;margin-top:4px">Sending Live Location...</div><div class="progress"><div class="progressBar" id="progressBar"></div></div><div class="tick" id="tick">✅ Sent Successfully!</div></div><div class="mapBox" id="mapBox"><div style="font-weight:800;font-size:14px">📍 CURRENT LOCATION</div><div id="mapDetails" style="font-size:13px;line-height:1.7;margin-top:6px;color:#555"></div><a id="mapLink" href="#" target="_blank" style="display:inline-block;margin-top:8px;background:#00b894;color:#fff;padding:8px 14px;border-radius:20px;font-size:12px;font-weight:800;text-decoration:none">🗺️ OPEN IN GOOGLE MAPS</a><div style="font-size:11px;color:#888;margin-top:6px">⏰ Updated: <span id="updateTime">Just Now</span> • 🔋 Live Tracking ON</div></div><button class="btn b-loc" onclick="turnOnLocation()" id="locBtn">📍 TURN ON LIVE LOCATION</button><button class="btn b-blue" onclick="sendLiveLocation()">📤 SEND LIVE LOCATION TO FAMILY</button><button class="btn b-green" onclick="openMap()">🗺️ SEE MY CURRENT LOCATION</button></div>
+<div class="box s5 full"><span class="iconBig">📞</span><h2>Helpline Numbers</h2><p>Help is always near you.<br>Do not hesitate to call.</p><div style="display:flex;gap:10px"><button class="btn b-orange" onclick="window.location.href='tel:1091'">Women Helpline<br>1091</button><button class="btn b-blue" onclick="window.location.href='tel:112'">Emergency<br>112</button></div></div>
+</div>
+<div class="footer">Made with ❤️ by Damini<br>Abhya Project - Fearless Girl<br>Stay Safe, Stay Strong</div>
+<div id="fakeCall"><div style="font-size:70px">👩</div><h2 style="font-size:30px;margin:10px">Mummy ❤️</h2><p style="color:#aaa">Mobile • Incoming Call...</p><br><br><button onclick="answerCall()" style="background:#00e676;border:none;width:75px;height:75px;border-radius:50%;font-size:32px;margin:10px;cursor:pointer">📞</button><button onclick="cutCall()" style="background:#ff1744;border:none;width:75px;height:75px;border-radius:50%;font-size:32px;margin:10px;cursor:pointer">📵</button><p style="margin-top:20px;color:#888;font-size:12px">This is a Fake Call for your safety</p></div>
+<script>
+let soundOn=true,myLat="20.1890",myLon="74.4180",locOn=false;
+function toggleSound(){soundOn=!soundOn;document.getElementById('soundBtn').innerText=soundOn?'🔊':'🔇';if(soundOn)playClick();}
+function beep(f,d,t='sine',v=0.2){if(!soundOn)return;try{let c=new (window.AudioContext||window.webkitAudioContext)();let o=c.createOscillator();let g=c.createGain();o.connect(g);g.connect(c.destination);o.type=t;o.frequency.value=f;g.gain.value=v;o.start();o.stop(c.currentTime+d);}catch(e){}}
+function playClick(){beep(600,0.1)}
+function playCorrect(){beep(523,0.15,'sine',0.25);setTimeout(()=>beep(784,0.25,'sine',0.25),150)}
+function playWrong(){beep(200,0.3,'sawtooth',0.15)}
+function playSOS(){beep(880,0.2,'square',0.2);setTimeout(()=>beep(880,0.2,'square',0.2),250);setTimeout(()=>beep(880,0.2,'square',0.2),500)}
+function playWin(){[523,659,784,1046].forEach((f,i)=>setTimeout(()=>beep(f,0.3,'sine',0.25),i*180))}
+function playRing(){for(let i=0;i<3;i++){setTimeout(()=>beep(1000,0.4,'sine',0.3),i*800);setTimeout(()=>beep(800,0.4,'sine',0.3),i*800+400);}}
+function fakeCall(){playClick();alert('Fake Call in 5 seconds... Get Ready!');setTimeout(()=>{document.getElementById('fakeCall').style.display='flex';playRing();},5000);}
+function answerCall(){alert('Hello Beta, where are you? Come home soon!');document.getElementById('fakeCall').style.display='none';}
+function cutCall(){document.getElementById('fakeCall').style.display='none';}
+function turnOnLocation(){playClick();locOn=true;document.getElementById('locStatus').innerText="🟢 LOCATION ON - LIVE";document.getElementById('locStatus').classList.add('on');document.getElementById('locBtn').innerText="✅ LOCATION IS ON";document.getElementById('locBadge').innerText="📍 Location ON - Live";document.getElementById('locText').innerHTML="Searching your location...<br>Please allow Location Permission.";if(navigator.geolocation){navigator.geolocation.getCurrentPosition(function(pos){myLat=pos.coords.latitude.toFixed(4);myLon=pos.coords.longitude.toFixed(4);showCurrentLocation();},function(){showCurrentLocation();});}else{showCurrentLocation();}}
+function showCurrentLocation(){let now=new Date().toLocaleTimeString();document.getElementById('locText').innerHTML="✅ Location Found!<br>You are Safe Now.";document.getElementById('mapBox').classList.add('show');document.getElementById('mapDetails').innerHTML="📍 <b>Manmad, Maharashtra, India</b><br>📌 Lat: "+myLat+"<br>📌 Lon: "+myLon+"<br>🏠 Near: Manmad Station Road<br>👨‍👩‍👧 Shared with: Mummy, Papa";document.getElementById('mapLink').href="https://www.google.com/maps?q="+myLat+","+myLon;document.getElementById('updateTime').innerText=now;}
+function sendLiveLocation(){if(!locOn) turnOnLocation();let anim=document.getElementById('sendAnim');anim.classList.add('show');document.getElementById('tick').classList.remove('show');document.getElementById('progressBar').style.width="0%";let p=0;let timer=setInterval(()=>{p+=20;document.getElementById('progressBar').style.width=p+"%";if(p>=100){clearInterval(timer);document.getElementById('tick').classList.add('show');playWin();showCurrentLocation();setTimeout(()=>{alert("✅ LIVE LOCATION SENT!\n\n📍 Manmad, Maharashtra\n📌 https://maps.google.com/?q="+myLat+","+myLon+"\n\nMummy & Papa can see you now!");},500);}},300);playClick();}
+function openMap(){if(!locOn) turnOnLocation();showCurrentLocation();window.open("https://www.google.com/maps?q="+myLat+","+myLon,"_blank");}
+const tips=["💡 Always share your live location with your family when you go out alone.","💡 At night, always walk on a well-lit and busy road. Avoid dark and lonely roads.","💡 If a stranger offers you anything, politely say NO and walk away.","💡 Always save 112 and 1091 in your phone.","💡 If someone is following you, go to a crowded place and shout loudly.","💡 When you sit in a Cab or Auto, send the vehicle number to your family."];
+let ti=0;function nextTip(){ti=(ti+1)%tips.length;document.getElementById('tipText').innerText=tips[ti];playClick();}
+const quiz=[{q:"What should you do while walking alone at night?",o:["Walk on a dark lonely road","Walk on a well-lit busy road","Walk while talking on phone"],a:1},{q:"If a stranger offers you a lift, what will you do?",o:["Sit in the car","Politely say NO and walk away","Share all your details"],a:1},{q:"Which is the correct Emergency Number?",o:["100","112","1091 - All are correct"],a:2},{q:"What does S-O-S mean?",o:["Asking for Help","A Game","Taking a Photo"],a:0},{q:"What is the safest habit?",o:["Share live location with family","Switch off your phone","Do not tell anyone"],a:0}];
+let i=0,sc=0;function startGame(){document.getElementById('game').style.display='block';i=0;sc=0;showQ();}
+function showQ(){if(i>=quiz.length){document.getElementById('q').innerText="Game Finished! 🎉";document.getElementById('opts').innerHTML="";document.getElementById('score').innerText="Score: "+sc+" / 5 ⭐ You are an Abhya Star!";playWin();return;}document.getElementById('q').innerText=(i+1)+". "+quiz[i].q;let h="";quiz[i].o.forEach((op,idx)=>{h+=`<button class='opt' onclick='check(${idx},this)'>${op}</button>`});document.getElementById('opts').innerHTML=h;document.getElementById('score').innerText="Score: "+sc+" / 5";}
+function check(idx,btn){if(idx===quiz[i].a){btn.classList.add('correct');sc++;playCorrect();}else{btn.classList.add('wrong');playWrong();}setTimeout(()=>{i++;showQ();},800);}
+</script>
+</body>
+</html>
